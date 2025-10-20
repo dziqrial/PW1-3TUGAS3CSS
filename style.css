@@ -1,0 +1,213 @@
+.logo img {
+  width: 30px;
+  height: 30px;
+  border-radius: 2px;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/*bg color*/
+header {
+  background-color: gold;
+}
+nav {
+  background-color: navy;
+}
+section {
+  background-color: #f5f5f5;
+}
+footer {
+  background-color: navy;
+}
+article {
+  background-color: gold;
+}
+aside {
+  background-color: #d9d9d9;
+}
+nav {
+  margin: 0%;
+  display: flex;
+  gap: 0;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  color: gold;
+}
+.menu a {
+  text-decoration: none;
+  color: gold;
+  font-weight: bold;
+  margin: 0 15px;
+}
+.menu a:hover {
+  color: navy;
+  background-color: white;
+  border-radius: 10px;
+  padding: 5px;
+  transition: all 0.3s ease;
+}
+header {
+  margin-bottom: 0%;
+  color: navy;
+}
+body {
+  color: white;
+  background-color: navy;
+}
+section {
+  font-family: Arial, Helvetica, sans-serif;
+  color: navy;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  align-items: stretch;
+}
+article {
+  padding: 10px;
+  margin: 10px;
+  border: 7px solid gold;
+  border-radius: 10px;
+}
+article ul {
+  padding-left: 20px;
+}
+aside {
+  border: 7px solid gold;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px;
+  margin-left: 0;
+  justify-content: space-between;
+}
+
+aside h3 {
+  color: #0a2342;
+  border-bottom: 2px solid #ffd700;
+  padding-bottom: 5px;
+  margin-bottom: 10px;
+}
+
+aside a {
+  color: #0a2342;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+aside a:hover {
+  color: #ffd700;
+}
+
+aside ul {
+  padding-left: 20px;
+}
+footer {
+  border: 10px solid #f5f5f5;
+  padding: 10px;
+}
+p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ========== TAMBAHAN UNTUK HALAMAN PROFIL & KONTAK ========== */
+
+/* Area utama halaman profil dan kontak */
+main {
+  background-color: #f5f5f5;
+  color: navy;
+  padding: 40px;
+  min-height: 70vh; /* biar konten gak kependekan */
+}
+
+/* Judul halaman */
+main h2 {
+  border-bottom: 3px solid gold;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+  color: navy;
+}
+
+/* Subjudul */
+main h3 {
+  color: #0a2342;
+  margin-top: 20px;
+  border-left: 5px solid gold;
+  padding-left: 10px;
+}
+
+/* Paragraf & list */
+main p,
+main li {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+/* List rapi di profil */
+main ul {
+  padding-left: 20px;
+}
+
+/* Form kontak */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+form label {
+  font-weight: bold;
+  color: navy;
+}
+
+form input,
+form textarea {
+  padding: 10px;
+  border: 2px solid gold;
+  border-radius: 5px;
+  font-size: 1rem;
+  color: navy;
+}
+
+form input:focus,
+form textarea:focus {
+  outline: none;
+  border-color: navy;
+  background-color: #fffde7;
+}
+
+/* Tombol kirim */
+button {
+  background-color: gold;
+  color: navy;
+  border: none;
+  padding: 10px 15px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #e6c200;
+  color: white;
+}
+
+/* Link kontak langsung */
+main a {
+  color: navy;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main a:hover {
+  color: gold;
+}
+
+/* Penyesuaian footer biar tetap nempel bawah */
+footer {
+  margin-top: auto;
+}
